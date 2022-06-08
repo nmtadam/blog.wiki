@@ -50,7 +50,7 @@ nmtadam@bgt-140510-bm01:~$ echo 144d a824 | sudo tee /sys/bus/pci/drivers/vfio-p
 
 The last step is to pass the proper options to qemu
 
-`-device vfio-pci,host=d9:00.0
+`-device vfio-pci,host=db:00.0
 `
 
 # Run QEMU
