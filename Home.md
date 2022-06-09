@@ -3,4 +3,4 @@ Welcome to nmtadam's open source blog. In this blog I will write about open sour
 # Entries
 |Date|Title|
 |----|-----|
-|2022-06-xx|VFIO Passthrough|
+|2022-06-09|[VFIO Passthrough](https://github.com/nmtadam/blog/wiki/VFIO-Passthrough-with-QEMU)|
